@@ -1,6 +1,6 @@
 # Doctrina
 
-Namespace stub. by Strategos.
+Strategos tool. Coming soon.
 
 GitHub: https://github.com/ShadowStrike-CTF/doctrina
 
